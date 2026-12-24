@@ -1,0 +1,4 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = /content/drive/MyDrive/MISIS/MLOps/dvc_storage

@@ -1,0 +1,5 @@
+outs:
+- md5: 8a3c43f6f39ab902245a3646dfe9cedd
+  size: 10347470
+  hash: md5
+  path: churn_random_forest.joblib

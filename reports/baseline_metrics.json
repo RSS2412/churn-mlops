@@ -1,0 +1,24 @@
+{
+    "model": "RandomForestClassifier",
+    "model_version": "1.0.0",
+    "target": "Churn",
+    "positive_class": 1,
+    "primary_metric": "F1",
+    "train_size": 4504,
+    "test_size": 1126,
+    "metrics": {
+        "Accuracy": 0.9893428063943162,
+        "Precision": 0.9635416666666666,
+        "Recall": 0.9736842105263158,
+        "F1": 0.9685863874345549,
+        "ROC-AUC": 0.999370220422852,
+        "Average Precision": 0.9969748609745845
+    },
+    "confusion_matrix": {
+        "TN": 929,
+        "FP": 7,
+        "FN": 5,
+        "TP": 185
+    },
+    "reproducibility_confirmed": true
+}

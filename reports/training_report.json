@@ -1,0 +1,93 @@
+{
+  "data": {
+    "source": "/content/drive/MyDrive/MISIS/MLOps/E_Commerce_Dataset.csv",
+    "encoding": "windows-1251",
+    "target": "Churn",
+    "positive_class": 1,
+    "train_rows": 4504,
+    "test_rows": 1126,
+    "feature_columns": [
+      "Tenure",
+      "PreferredLoginDevice",
+      "CityTier",
+      "WarehouseToHome",
+      "PreferredPaymentMode",
+      "Gender",
+      "HourSpendOnApp",
+      "NumberOfDeviceRegistered",
+      "PreferedOrderCat",
+      "SatisfactionScore",
+      "MaritalStatus",
+      "NumberOfAddress",
+      "Complain",
+      "OrderAmountHikeFromlastYear",
+      "CouponUsed",
+      "OrderCount",
+      "DaySinceLastOrder",
+      "CashbackAmount"
+    ],
+    "categorical_features": [
+      "PreferredLoginDevice",
+      "PreferredPaymentMode",
+      "Gender",
+      "PreferedOrderCat",
+      "MaritalStatus",
+      "CityTier"
+    ]
+  },
+  "model": {
+    "algorithm": "RandomForestClassifier",
+    "hyperparameters": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 16,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 150,
+      "n_jobs": 1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "preprocessing": {
+    "boxplot_applied": false,
+    "numeric_imputation": "median",
+    "categorical_encoding": "OrdinalEncoder",
+    "unknown_category_code": -1,
+    "resampling": "RandomOverSampler",
+    "sampling_strategy": "minority",
+    "resampling_random_state": 42
+  },
+  "cross_validation": {
+    "method": "StratifiedKFold",
+    "folds": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "selection_metric": "f1",
+    "mean_train_f1": 1.0,
+    "mean_validation_f1": 0.8734456160158338,
+    "std_validation_f1": 0.016534761040544
+  },
+  "test_metrics": {
+    "F1": 0.9685863874345549,
+    "Precision": 0.9635416666666666,
+    "Recall": 0.9736842105263158
+  },
+  "package_versions": {
+    "scikit-learn": "1.6.1",
+    "imbalanced-learn": "0.14.2",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0"
+  }
+}
