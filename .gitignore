@@ -8,3 +8,49 @@ __pycache__/
 /mlflow_backups
 /model_comparison
 /retraining_decision
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+dvc_env/
+mlflow_env/
+
+# Local logs
+/logs/
+/logs_*/
+
+# Local deployment artifacts
+/deployment_v1.1.0/
+/drift_data/
+/feedback_data/
+/staging_test_results/
+
+# Model binaries and archives
+*.joblib
+*.zip
+*.bundle
+
+# Backup files
+*_backup.py
+*_backup_*.py
+*_backup.yml
+*_backup_*.yml
+
+# Local credentials and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local MLflow storage
+/mlflow_tracking/
+/mlruns/
+*.db
+*.db-wal
+*.db-shm

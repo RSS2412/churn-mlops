@@ -1,0 +1,18 @@
+FROM churn-service:1.0.0-feedback
+
+WORKDIR /app
+
+COPY app.py /app/app.py
+
+COPY deployment_v1.1.0/churn_random_forest_v1.1.0.joblib /app/churn_random_forest_v1.1.0.joblib
+
+COPY deployment_v1.1.0/candidate_training_report.json /app/candidate_training_report.json
+
+ENV MODEL_VERSION=1.1.0
+ENV MODEL_PATH=/app/churn_random_forest_v1.1.0.joblib
+ENV TRAINING_REPORT_PATH=/app/candidate_training_report.json
+ENV LOG_DIR=/app/logs
+
+EXPOSE 8000
+
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]

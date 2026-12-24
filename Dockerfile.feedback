@@ -1,0 +1,5 @@
+FROM churn-service:1.0.0-monitoring
+
+WORKDIR /app
+
+COPY app.py .
