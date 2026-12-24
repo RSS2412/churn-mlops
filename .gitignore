@@ -1,1 +1,10 @@
 /feedback_data_validated
+
+# Python cache files
+__pycache__/
+*.pyc
+/candidate_artifacts
+/feedback_evaluation
+/mlflow_backups
+/model_comparison
+/retraining_decision

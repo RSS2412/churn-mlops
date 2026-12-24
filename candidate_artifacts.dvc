@@ -1,0 +1,6 @@
+outs:
+- md5: 72af4a3a94d7b3c89ced33540e7a6a8f.dir
+  size: 10810396
+  nfiles: 2
+  hash: md5
+  path: candidate_artifacts

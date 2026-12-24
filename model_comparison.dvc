@@ -1,0 +1,6 @@
+outs:
+- md5: ef3ecfec6bf7b2450e30b9387ce1fca9.dir
+  size: 260468
+  nfiles: 14
+  hash: md5
+  path: model_comparison

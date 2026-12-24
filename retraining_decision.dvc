@@ -1,0 +1,6 @@
+outs:
+- md5: e07df43a0dad4f24006b25f5a79849c0.dir
+  size: 10458
+  nfiles: 4
+  hash: md5
+  path: retraining_decision
