@@ -1,0 +1,6 @@
+outs:
+- md5: 0ce52f10c5755eabcde9a9bd311d369f.dir
+  size: 1260634
+  nfiles: 9
+  hash: md5
+  path: feedback_data_validated
